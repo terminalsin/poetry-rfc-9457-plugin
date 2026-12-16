@@ -1,4 +1,4 @@
-[![RFC 9457 for Poetry — See why a package was blocked, right in your terminal.](assets/header.svg)](#quick-start)
+[![RFC 9457 for Poetry — See why a package was blocked, right in your terminal.](assets/header.png)](#quick-start)
 
 <p align="center">
   <a href="#quick-start"><strong>Quick start</strong></a> &nbsp;·&nbsp;
