@@ -1,12 +1,14 @@
 [build-system]
-requires = ["poetry-core>=2.0,<3"]
+requires = ["poetry-core>=2.2,<3"]
 build-backend = "poetry.core.masonry.api"
 
 [project]
 name = "poetry-rfc-9457-plugin"
 version = "0.1.0"
-description = "Display RFC 9457 problem details from package sources in Poetry."
+description = "Show package index error messages in Poetry and CI logs using RFC 9457 (PEP 847)."
 readme = "README.md"
+license = "MIT"
+keywords = ["poetry-plugin", "pypi", "rfc9457", "pep847", "problem-details"]
 requires-python = ">=3.10"
 dependencies = [
     "poetry>=2.2,<2.6",
@@ -19,6 +21,7 @@ rfc-9457 = "poetry_rfc_9457_plugin:ProblemDetailsPlugin"
 
 [project.urls]
 Repository = "https://github.com/terminalsin/poetry-rfc-9457-plugin"
+Issues = "https://github.com/terminalsin/poetry-rfc-9457-plugin/issues"
 
 [tool.ruff.lint]
 extend-select = ["I", "B", "UP"]
