@@ -5,6 +5,8 @@
 [![PEP 847](https://img.shields.io/badge/PEP-847-50545B?style=flat-square&labelColor=242424)](https://peps.python.org/pep-0847/)
 [![RFC 9457](https://img.shields.io/badge/RFC-9457-50545B?style=flat-square&labelColor=242424)](https://www.rfc-editor.org/rfc/rfc9457.html)
 
+[Install](#install) · [Demo](#demo) · [CI](#ci) · [Troubleshooting](#troubleshooting)
+
 When a package index rejects a request, this plugin prints the server’s explanation in your terminal and CI logs.
 
 > **Release blocked** — demo 1.0 is 2 days old. Minimum age is 7 days.
