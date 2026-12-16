@@ -1,5 +1,10 @@
 [![Poetry · RFC 9457](assets/header.png)](#install)
 
+[![Poetry 2.2–2.5](https://img.shields.io/badge/Poetry-2.2%E2%80%932.5-35658F?style=flat-square&logo=poetry&logoColor=white&labelColor=242424)](pyproject.toml)
+[![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-35658F?style=flat-square&logo=python&logoColor=white&labelColor=242424)](pyproject.toml)
+[![PEP 847](https://img.shields.io/badge/PEP-847-50545B?style=flat-square&labelColor=242424)](https://peps.python.org/pep-0847/)
+[![RFC 9457](https://img.shields.io/badge/RFC-9457-50545B?style=flat-square&labelColor=242424)](https://www.rfc-editor.org/rfc/rfc9457.html)
+
 When a package index rejects a request, this plugin prints the server’s explanation in your terminal and CI logs.
 
 > **Release blocked** — demo 1.0 is 2 days old. Minimum age is 7 days.
