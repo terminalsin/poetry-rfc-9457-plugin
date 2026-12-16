@@ -1,10 +1,10 @@
-[![Poetry · RFC 9457](assets/header.png)](#install)
+[![Poetry · RFC 9457](https://raw.githubusercontent.com/terminalsin/poetry-rfc-9457-plugin/master/assets/header.png)](#install)
 
-[![Poetry 2.2–2.5](https://img.shields.io/badge/Poetry-2.2%E2%80%932.5-35658F?style=flat-square&logo=poetry&logoColor=white&labelColor=242424)](pyproject.toml)
-[![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-35658F?style=flat-square&logo=python&logoColor=white&labelColor=242424)](pyproject.toml)
+[![Poetry 2.2–2.5](https://img.shields.io/badge/Poetry-2.2%E2%80%932.5-35658F?style=flat-square&logo=poetry&logoColor=white&labelColor=242424)](https://github.com/terminalsin/poetry-rfc-9457-plugin/blob/master/pyproject.toml)
+[![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-35658F?style=flat-square&logo=python&logoColor=white&labelColor=242424)](https://github.com/terminalsin/poetry-rfc-9457-plugin/blob/master/pyproject.toml)
 [![PEP 847](https://img.shields.io/badge/PEP-847-50545B?style=flat-square&labelColor=242424)](https://peps.python.org/pep-0847/)
 [![RFC 9457](https://img.shields.io/badge/RFC-9457-50545B?style=flat-square&labelColor=242424)](https://www.rfc-editor.org/rfc/rfc9457.html)
-[![License MIT](https://img.shields.io/badge/License-MIT-50545B?style=flat-square&labelColor=242424)](LICENSE)
+[![License MIT](https://img.shields.io/badge/License-MIT-50545B?style=flat-square&labelColor=242424)](https://github.com/terminalsin/poetry-rfc-9457-plugin/blob/master/LICENSE)
 
 When a package index rejects a request, this plugin prints the server’s explanation in your terminal and CI logs.
 
@@ -18,7 +18,7 @@ When a package index rejects a request, this plugin prints the server’s explan
   - [Verify the installation](#verify-the-installation)
 - [Demo](#demo)
 - [CI](#ci)
-  - [Pin the plugin to a commit](#pin-the-plugin-to-a-commit)
+  - [Pin the plugin to a version](#pin-the-plugin-to-a-version)
 - [Troubleshooting](#troubleshooting)
   - [Missing error details](#missing-error-details)
   - [Package index response format](#package-index-response-format)
@@ -31,13 +31,13 @@ Choose the command that matches how you installed Poetry.
 ### With Poetry
 
 ```sh
-poetry self add git+https://github.com/terminalsin/poetry-rfc-9457-plugin.git
+poetry self add poetry-rfc-9457-plugin
 ```
 
 ### With pipx
 
 ```sh
-pipx inject poetry git+https://github.com/terminalsin/poetry-rfc-9457-plugin.git
+pipx inject poetry poetry-rfc-9457-plugin
 ```
 
 ### Verify the installation
@@ -50,16 +50,16 @@ Rerun the command that failed, such as `poetry install` or `poetry lock`. The pl
 
 Both runs hit the same local index and exit with code `1`. The second run shows why the index blocked the release.
 
-![Poetry lock with plugins disabled shows only HTTP 451. With the plugin, Poetry also shows the seven-day minimum release age.](assets/poetry-lock.gif)
+![Poetry lock with plugins disabled shows only HTTP 451. With the plugin, Poetry also shows the seven-day minimum release age.](https://raw.githubusercontent.com/terminalsin/poetry-rfc-9457-plugin/master/assets/poetry-lock.gif)
 
 ## CI
 
 Install the plugin before the dependency step and capture **stderr**.
 
-### Pin the plugin to a commit
+### Pin the plugin to a version
 
 ```sh
-poetry self add "git+https://github.com/terminalsin/poetry-rfc-9457-plugin.git#98c2deb5c1d525743c630b4e3b92114d6fa18cdc"
+poetry self add poetry-rfc-9457-plugin==0.1.0
 ```
 
 ## Troubleshooting
